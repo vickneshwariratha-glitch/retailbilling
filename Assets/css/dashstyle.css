@@ -1,0 +1,93 @@
+*{
+   
+    font-family:"Inter", sans-serif;
+    box-sizing: border-box;
+
+
+}
+.greenbackgr{
+    background-color: #4ea517;
+}
+#cartimage{
+    display:inline-block;
+   
+   
+}
+.greentext{
+    color:#43a109;
+}
+.adecoration
+{
+    text-decoration: none;
+color: black;
+}
+.textline:hover{
+   background-color: #43a109;
+   color: white;
+}
+.imgcolor{
+    color: black;
+}
+.linksleft{
+    width: 10vw;
+}
+.innerbox1{
+    width: 40px;
+    height: 40px;
+    background-color: #c5d3e9;
+    padding: 3px;
+    border-radius: 4px;
+}
+.innerbox2{
+    width: 40px;
+    height: 40px;
+    background-color:#F9D0CD;
+    padding: 3px;
+    border-radius: 4px;
+}
+.innerbox3{
+    width: 40px;
+    height: 40px;
+    background-color:#e2dcbe;
+    padding: 3px;
+    border-radius: 4px;
+}
+.innerbox4{
+    width: 40px;
+    height: 40px;
+    background-color:#9ED3DC;
+    padding: 3px;
+    border-radius: 4px;
+}
+.outerbox{
+    width:15vw;
+    height: 22vh;
+    background-color: white;
+    padding: 5px;
+    border: 1px solid gray;
+    border-radius: 8px;
+}
+.maindash{
+    background-color: #bbbab5;
+}
+.drawborder{
+    border: 1px solid gray;
+    border-radius: 18px;
+}
+.linksleft{
+    width: 30vw;
+}
+.maindash{
+    width:60vw;
+}
+
+@media only screen and (max-width:330px){
+    .linksleft{
+    width: 100vw;
+    padding-left: 20px;
+    margin-left: 20px;
+}
+.maindash{
+    width:100vw;
+}
+}

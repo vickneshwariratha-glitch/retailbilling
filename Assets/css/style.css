@@ -1,0 +1,23 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family:"Inter", sans-serif;
+    box-sizing: border-box;
+
+
+}
+.greenbackgr{
+    background-color: #43a109;
+}
+#cartimage{
+    display:inline-block;
+   
+   
+}
+.greentext{
+    color:#43a109;
+}
+.adecoration
+{
+    text-decoration: none;
+}

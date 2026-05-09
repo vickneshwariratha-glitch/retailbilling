@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RetailFlow-Smart retail billing</title>
+    <link rel="stylesheet" href="./Assets/css/dashstyle.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+    <body>
+    <div class="container px-2 d-flex flex-column flex-lg-row ">
+    <div class="px-3 my-5 linksleft">
+        <div class="d-flex p-5 m-5 g-4">
+            <div class="greenbackgr" id="cartimage">
+                <img src="./Assets/images/retailcart.png" class="imagesize"/>
+         <!-- <h2 class="text-center" id="retailhead">Retail<span class="greentext">Flow</span></h2> -->
+            </div>
+            <h3 class="text-center" id="retailhead">Retail<span class="greentext">Flow</span></h3>
+         </div>
+         <nav class="d-flex flex-column">
+            <a class=" p-3 mb-2 d-flex g-4 text-decoration-none text-black" href="dashboard.html">
+                <img src="./Assets/images/dashboard (2).png"/>
+                <h4>Dashboard</h4>
+                
+            </a>
+            <a class="p-3 mb-2 d-flex g-4 text-decoration-none text-black textline" href="products.html">
+                <img src="./Assets/images/products (2).png"/>
+                <h4>Products</h4>
+                
+            </a>
+            <a class="greenbackgr p-3 mb-2 d-flex g-4 text-decoration-none text-black textline" href="customers.html">
+                <img src="./Assets/images/customers2.png"/>
+                <h4>Customers</h4>
+                
+            </a>
+             <a class="p-3 mb-2 d-flex g-4 text-decoration-none text-black textline" href="#">
+                <img src="./Assets/images/billing2.png"/>
+                <h4>Billing</h4>
+                
+             </a>
+            <a class="p-3 mb-2 d-flex g-4 text-decoration-none text-black textline" href="#">
+               <img src="./Assets/images/invoice2.png"/>
+               <h4>Invoices</h4>
+                
+            </a>
+            <a class="p-3 mb-2 d-flex g-4 text-decoration-none text-black textline" href="#">
+                <img src="./Assets/images/settings2.png"/>
+                <h4>Settings</h4>
+                
+            </a>
+         </nav>
+
+
+    </div>
+    <!--Main Products dash with tables-->
+    <div class="px-3 my-5 maindash">
+        <h4 class="p-3 my-3">Customers</h4>
+        <p p-3>Manage your customer list</p>
+        <div class="row bg-white p-4 mx-4 rounded">
+            <div class="col-12 col-lg-6">
+            <form>
+                <input type="text" name="prodnameorsku"  class="form-control" placeholder="Search customer by name or email"/>
+            <button class="d-flex text-decoration-none px-3 greenbackgr" >
+                <img src="./Assets/images/whiteplus.png"/>
+                <h4 class="p-2 text-white">Add Customer</h4>
+            </button>
+            </form>
+            </div>
+        
+        </div>
+        <!--Table starting-->
+        <table class="table my-5">
+  <thead>
+    <tr class="table-secondary">
+      <th scope="col">Customer Name</th>
+      <th scope="col">Phone</th>
+      <th scope="col">Email</th>
+      <th scope="col">Total Purchases</th>
+      <!-- <th scope="col">GST %</th> -->
+      <th scope="col">Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <!-- <th scope="row">1</th> -->
+      <td>Rajesh Kumar</td>
+      <td>+91 98765 43210</td>
+      <td>&#8377;rajesh@gmail.com</td>
+      <td>&#8377;45,280</td>
+      <!-- <td>5%</td> -->
+      <td><button><img src="./Assets/images/editimg.png"/></button>
+    <button><img src="./Assets/images/deleteimg.png"/></button></td>
+    </tr>
+     <tr>
+      <!-- <th scope="row">1</th> -->
+      <td>Priya Sharma</td>
+      <td>+91 98344 56231</td>
+      <td>&#8377;priya@gmail.com</td>
+      <td>&#8377;32,150</td>
+      <!-- <td>5%</td> -->
+      <td><button><img src="./Assets/images/editimg.png"/></button>
+    <button><img src="./Assets/images/deleteimg.png"/></button></td>
+    </tr>
+     <tr>
+      <!-- <th scope="row">1</th> -->
+      <td>Mrunal</td>
+      <td>+91 63867 90435</td>
+      <td>mrunal@gmail.com</td>
+      <td>&#8377;21,450</td>
+      <!-- <td>5%</td> -->
+      <td><button><img src="./Assets/images/editimg.png"/></button>
+    <button><img src="./Assets/images/deleteimg.png"/></button></td>
+    </tr>
+     <tr>
+      <!-- <th scope="row">1</th> -->
+      <td>Jeyalakshmi</td>
+      <td>+91 78456 90344</td>
+      <td>jeya@gmail.com</td>
+      <td>&#8377;65</td>
+      <!-- <td>12%</td> -->
+      <td><button><img src="./Assets/images/editimg.png"/></button>
+    <button><img src="./Assets/images/deleteimg.png"/></button></td>
+    </tr>
+   
+    
+  </tbody>
+</table>
+
+    </div>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+ </body>
+ </html>

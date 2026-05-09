@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RetailFlow-Smart retail billing</title>
+    <link rel="stylesheet" href="./Assets/css/dashstyle.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+ <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+    <script type="text/javascript">
+      google.charts.load('current', {'packages':['corechart']});
+      google.charts.setOnLoadCallback(drawChart);
+
+      function drawChart() {
+        var data = google.visualization.arrayToDataTable([
+          ['Days of the week', 'Revenue'],
+          ['Mon',  4200],
+          ['Tue',  3800],
+          ['Wed',  5000],
+          ['Thu',  4800],
+          ['Fri',  6200],
+
+          ['Sat',  7400]
+
+
+
+
+
+
+
+        ]);
+
+        var options = {
+          title: 'Weekly Revenue',
+          curveType: 'function',
+          legend: { position: 'bottom' }
+        };
+
+        var chart = new google.visualization.LineChart(document.getElementById('curve_chart'));
+
+        chart.draw(data, options);
+      }
+
+      google.charts.load('current', {packages: ['corechart', 'bar']});
+google.charts.setOnLoadCallback(drawBasic);
+
+function drawBasic() {
+
+      var data = google.visualization.arrayToDataTable([
+        ['Products', 'Quantity',{ role: 'style' }],
+        ['Sugar', 125 ,'color:orange'],
+        ['Eggs', 145,'color:orange'],
+        ['Bread',160, 'color:orange'],
+        ['Milk', 195,'color:orange'],
+        ['Rice (1Kg)', 125,'color:orange']
+      ]);
+
+      var options = {
+        title: 'Top Selling Products',
+        chartArea: {width: '40%'},
+        hAxis: {
+          title: 'Quantity',
+          minValue: 0
+        },
+        vAxis: {
+          title: 'Products'
+        }
+      };
+
+      var chart = new google.visualization.BarChart(document.getElementById('chart_div'));
+
+      chart.draw(data, options);
+    }
+
+    </script>
+
+</head>
+<body>
+    <div class="container px-2 d-flex flex-column flex-lg-row ">
+    <div class="px-3 my-5 linksleft">
+        <div class="d-flex p-5 m-5 g-4">
+            <div class="greenbackgr" id="cartimage">
+                <img src="./Assets/images/retailcart.png" class="imagesize"/>
+         <!-- <h2 class="text-center" id="retailhead">Retail<span class="greentext">Flow</span></h2> -->
+            </div>
+            <h3 class="text-center" id="retailhead">Retail<span class="greentext">Flow</span></h3>
+         </div>
+         <nav class="d-flex flex-column">
+            <a class="greenbackgr p-3 mb-2 d-flex g-4 text-decoration-none text-white" href="dashboard.html">
+                <img src="./Assets/images/dashboard (2).png"/>
+                <h4>Dashboard</h4>
+                
+            </a>
+            <a class="p-3 mb-2 d-flex g-4 text-decoration-none text-black textline" href="products.html">
+                <img src="./Assets/images/products (2).png"/>
+                <h4>Products</h4>
+                
+            </a>
+            <a class="p-3 mb-2 d-flex g-4 text-decoration-none text-black textline" href="customers.html">
+                <img src="./Assets/images/customers2.png"/>
+                <h4>Customers</h4>
+                
+            </a>
+             <a class="p-3 mb-2 d-flex g-4 text-decoration-none text-black textline" href="#">
+                <img src="./Assets/images/billing2.png"/>
+                <h4>Billing</h4>
+                
+             </a>
+            <a class="p-3 mb-2 d-flex g-4 text-decoration-none text-black textline" href="#">
+               <img src="./Assets/images/invoice2.png"/>
+               <h4>Invoices</h4>
+                
+            </a>
+            <a class="p-3 mb-2 d-flex g-4 text-decoration-none text-black textline" href="#">
+                <img src="./Assets/images/settings2.png"/>
+                <h4>Settings</h4>
+                
+            </a>
+         </nav>
+
+
+    </div>
+<!--Main Dashboard-->
+    <div class="px-4 my-5 maindash">
+        <h3>Dashboard</h3>
+        <p>Welcome back! Here's your business overview</p>
+        <!--Today sales div-->
+        <div class="d-flex justify-content-evenly flex-wrap">
+        <div class="d-flex outerbox align-items-start">
+            <div>
+            <div class="innerbox1 my-3">
+                <img src="./Assets/images/todaysales.png" alt="today sales image"/>
+            </div>
+            <h4>&#8377;45,280</h4>
+            <p>Today's Sales</p>
+            </div>
+            <p>+12.5%</p>
+        </div>
+
+     <div class="d-flex outerbox align-items-start">
+            <div>
+            <div class="innerbox2 my-3">
+                <img src="./Assets/images/redreceipt.png" alt="receipt image"/>
+            </div>
+            <h4>127</h4>
+            <p>Total invoices</p>
+            </div>
+            <p>+8.5%</p>
+        </div>
+        <div class="d-flex outerbox align-items-start">
+            <div>
+            <div class="innerbox3 my-3">
+                <img src="./Assets/images/cyanproduct.png" alt="product image"/>
+            </div>
+            <h4>1,248</h4>
+            <p>Products</p>
+            </div>
+            <p>+245</p>
+        </div>
+        <div class="d-flex outerbox align-items-start">
+            <div>
+            <div class="innerbox4 my-3">
+                <img src="./Assets/images/navybluecustomer.png" alt="customer image"/>
+            </div>
+            <h4>892</h4>
+            <p>Customers</p>
+            </div>
+            <p>+15</p>
+        </div>
+    </div>
+        
+
+        
+    
+<div class="d-flex flex-column flex-lg-row justify-content-lg-evenly my-5">
+    <!--Line chart and bar graph-->
+        <div id="curve_chart" style="width: 500px; height: 400px" class="drawborder my-5 ml-5"></div>
+        <div id="chart_div" style="width: 500px; height: 400px" class="drawborder my-5 ml-5"></div>
+  </div>
+
+  <div class="container bg-white p-4 my-5 rounded">
+    <h4>Quick Actions</h4>
+    <div class="d-flex flex-column flex-md-row  justify-content-md-around">
+    <a href="#" class="text-decoration-none text-black">
+    <div class="outerbox">
+            <div class="d-flex justify-content-evenly pt-5">
+                <div class="innerbox1 my-3">
+                    <img src="./Assets/images/greenplus.png" alt="add image"/>
+                </div>
+                <div>
+                    <h5>Create invoice</h5>
+                    <p>Start new billing</p>
+
+                </div>
+            
+            </div>
+           
+        </div>
+        </a>
+
+        <a href="#" class="text-decoration-none text-black">
+    <div class="outerbox">
+            <div class="d-flex justify-content-evenly pt-5">
+                <div class="innerbox3 my-3">
+                    <img src="./Assets/images/orangepacking.png" alt="add product image"/>
+                </div>
+                <div>
+                    <h5>Add Product</h5>
+                    <p>Manage inventory</p>
+
+                </div>
+            
+            </div>
+           
+        </div>
+        </a>
+    
+  </div>
+
+</div>
+</div>
+</div>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+</body>
+</html>
